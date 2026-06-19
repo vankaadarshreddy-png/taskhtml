@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Form Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block; /* block-level element */
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .inline-elements {
+      display: inline-block; /* inline-block example */
+      margin-right: 10px;
+    }
+    .btn-group {
+      margin-top: 15px;
+      text-align: center;
+    }
+    button {
+      width: auto;
+      padding: 10px 20px;
+      margin: 5px;
+      cursor: pointer;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h1>User Information Form</h1>
+
+    <!-- Text -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <!-- Password -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter password" required>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter email" required>
+
+    <!-- Telephone -->
+    <label for="tel">Phone Number:</label>
+    <input type="tel" id="tel" placeholder="123-456-7890" required>
+
+    <!-- URL -->
+    <label for="website">Website:</label>
+    <input type="url" id="website" placeholder="https://example.com">
+
+    <!-- File -->
+    <label for="file">Upload File:</label>
+    <input type="file" id="file" required>
+
+    <!-- Date -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" required>
+
+    <!-- Datetime-local -->
+    <label for="appointment">Appointment:</label>
+    <input type="datetime-local" id="appointment" required>
+
+    <!-- Checkbox -->
+    <label>Interests:</label>
+    <div class="inline-elements">
+      <input type="checkbox" id="coding" value="Coding">
+      <label for="coding">Coding</label>
+    </div>
+    <div class="inline-elements">
+      <input type="checkbox" id="music" value="Music">
+      <label for="music">Music</label>
+    </div>
+
+    <!-- Radio -->
+    <label>Gender:</label>
+    <div class="inline-elements">
+      <input type="radio" id="male" name="gender" value="Male" required>
+      <label for="male">Male</label>
+    </div>
+    <div class="inline-elements">
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+    </div>
+
+    <!-- Range -->
+    <label for="experience">Experience (years):</label>
+    <input type="range" id="experience" min="0" max="10" value="5">
+
+    <!-- Color -->
+    <label for="favcolor">Favorite Color:</label>
+    <input type="color" id="favcolor" value="#0000ff">
+
+    <!-- Buttons -->
+    <div class="btn-group">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+</body>
+</html>
